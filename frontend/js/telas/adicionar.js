@@ -57,7 +57,7 @@ export function telaAdicionar(principal, app) {
             { class: "alerta alerta--info" },
             "A leitura automática está desligada neste servidor. A foto fica guardada e você digita a data na tela seguinte."
           )
-        : null
+        : ""
     );
   }
 
